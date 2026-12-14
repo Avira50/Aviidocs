@@ -1,8 +1,5 @@
 {
-  "name": "KaliDocs & LabCompanion",
-  "description": "Beginner-to-Pro CLI Reference & Defensive Auditing Study Guide for university cybersecurity students learning open-source security utilities in isolated home labs.",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
+  "name": "AviiDocs",
+  "description": " Kali linux guide docs & Defensive Auditing Study Guide for university cybersecurity students learning open-source security utilities in isolated home labs.",
+  "requestFramePermissions": []
 }

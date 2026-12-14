@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { CategoryView } from './components/CategoryView';
 import { ProgressModal } from './components/ProgressModal';
 import { RoadmapModal } from './components/RoadmapModal';
@@ -213,6 +214,8 @@ export default function App() {
         onJumpToTool={handleProgressJump}
         onResetProgress={resetProgress}
       />
+
+      <SpeedInsights />
     </div>
   );
 }
